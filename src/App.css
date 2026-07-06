@@ -1,0 +1,260 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+}
+
+.header {
+  background: linear-gradient(90deg, #0b5d3b, #1c8c5f);
+  color: white;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 45px;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background: white;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  background: #25D366;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 18px;
+}
+
+.packages {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.card {
+  background: white;
+  width: 300px;
+  display: inline-block;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  font-size: 28px;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}.header h1 {
+  margin: 0;
+  font-size: 45px;
+}
+
+.header p {
+  margin-top: 10px;   /* 👈 یہ gap دیتا ہے */
+  font-size: 18px;
+}a {
+  text-decoration: none;
+}.btn {
+  text-decoration: none;
+}.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background-image: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+.hero h2,
+.hero p,
+.hero a {
+  position: relative;
+  z-index: 2;
+}.about {
+  padding: 40px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.about p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 16px;
+  color: #333;
+}
+
+.fleet {
+  padding: 40px;
+  text-align: center;
+  background: #f4f4f4;
+}
+
+.fleet .card {
+  display: inline-block;
+  width: 250px;
+  margin: 10px;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}.fleet {
+  padding: 40px 20px;
+  text-align: center;
+  background: #f5f5f5;
+}
+
+.fleet h2 {
+  margin-bottom: 25px;
+  color: #0b5d3b;
+}
+
+.fleet .card {
+  display: inline-block;
+  width: 230px;
+  margin: 10px;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}.about {
+  background: #ffffff;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.about h2 {
+  color: #0b5d3b;
+  margin-bottom: 20px;
+}
+
+.about p {
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.8;
+  color: #444;
+}
+
+.why-us {
+  background: #eef8f1;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.why-us h2 {
+  color: #0b5d3b;
+  margin-bottom: 30px;
+}.contact {
+  padding: 50px 20px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.contact h2 {
+  color: #0b5d3b;
+  margin-bottom: 20px;
+}
+
+.contact p {
+  margin: 10px 0;
+}
+
+.map {
+  padding: 40px 20px;
+  background: #f5f5f5;
+}
+
+.map h2 {
+  text-align: center;
+  color: #0b5d3b;
+  margin-bottom: 20px;
+}
+
+.footer {
+  background: #0b5d3b;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.footer p {
+  margin: 5px 0;
+}body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f7f6;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+}
+
+.card {
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+.btn {
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0b5d3b;
+  color: white;
+}.reviews {
+  padding: 50px 20px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.reviews h2 {
+  color: #76e407;
+  margin-bottom: 25px;
+}.gallery {
+  padding: 50px 20px;
+  text-align: center;
+  background: #fffefe;
+}
+
+.gallery h2 {
+  color: #5d1d0b;
+  margin-bottom: 50px;
+}
