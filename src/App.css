@@ -81,10 +81,10 @@ body {
 }.hero {
   text-align: center;
   padding: 80px 20px;
-  background-image: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+  background-image: url("/hero-bg.jpg.jpeg");
   background-size: cover;
   background-position: center;
-  color: white;
+  color: rgb(219, 255, 42);
   position: relative;
 }
 
@@ -104,16 +104,16 @@ body {
   position: relative;
   z-index: 2;
 }.about {
-  padding: 40px;
+  padding: 60px;
   text-align: center;
-  background: #ffffff;
+  background: #181717;
 }
 
 .about p {
   max-width: 800px;
   margin: auto;
   font-size: 16px;
-  color: #333;
+  color: #ea0c0c;
 }
 
 .fleet {
@@ -127,7 +127,7 @@ body {
   width: 250px;
   margin: 10px;
   padding: 20px;
-  background: white;
+  background: rgb(12, 12, 12);
   border-radius: 10px;
   box-shadow: 0 3px 10px rgba(0,0,0,0.1);
 }.fleet {
@@ -257,4 +257,52 @@ h3 {
 .gallery h2 {
   color: #5d1d0b;
   margin-bottom: 50px;
+}.payment {
+  padding: 60px 20px;
+  text-align: center;
+  background: #f8fff7;
+}
+
+.payment h2 {
+  color: #0b8f3a;
+  margin-bottom: 30px;
+}
+
+.payment-card {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.payment-card p {
+  margin: 10px 0;
+}
+
+.payment-qr {
+  width: 220px;
+  height: auto;
+  border-radius: 10px;
+}.payment {
+  padding: 60px 20px;
+  text-align: center;
+  background: #f8fff7;
+}
+
+.payment-card {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.payment-qr {
+  width: 220px;
+  height: auto;
+  margin-top: 20px;
+  border-radius: 10px;
 }

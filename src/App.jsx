@@ -134,6 +134,39 @@ function App() {
     affordable prices. Your comfort and safety are our top priority.
   </p>
 </div>
+{/* Payment Details */}
+<div className="payment">
+  <h2>💳 Payment Details</h2>
+
+  <div className="payment-card">
+    <h3>EasyPaisa</h3>
+
+    <p><strong>Account Title:</strong> Rizwan Shaheen</p>
+    <p><strong>EasyPaisa Number:</strong> 0344-9333322</p>
+
+    <hr />
+
+    <h3>Bank Account Details</h3>
+
+    <p><strong>Bank Name:</strong> HABIBMETRO</p>
+    <p><strong>Account Title:</strong> RIZWAN SHAHEEN</p>
+    <p><strong>Account Number:</strong> 6040220301714102007</p>
+    <p><strong>IBAN:</strong> PK27MPBL0402067140102007</p>
+
+    <p style={{ marginTop: "20px" }}>
+      After making the payment, please send the payment screenshot on WhatsApp for confirmation.
+    </p>
+
+    <a
+      href="https://wa.me/923449333322"
+      target="_blank"
+      rel="noreferrer"
+      className="btn"
+    >
+      Send Payment Screenshot
+    </a>
+  </div>
+</div>
 
 {/* Why Choose Us */}
 <div className="why-us">
