@@ -2,11 +2,16 @@ import "./App.css";
 
 function App() {
   const tours = [
-    { name: "Murree", days: "1 Day", price: "Rs. 14,000" },
+    { name: "Murree/Nathia gali", days: "1 Day", price: "Rs. 14,000/18,000" },
     { name: "Shogran", days: "1 Day", price: "Rs. 30,000" },
     { name: "Neelum Valley", days: "3 Days", price: "Rs. 55,000" },
-    { name: "Naran Kaghan", days: "3 Days", price: "Rs. 60,000" },
-    { name: "Swat", days: "3 Days", price: "Rs. 60,000" },
+    { name: "Naran Kaghan", days: "3 Days", price: "Rs. 55,000" },
+    { name: "Swat", days: "3 Days", price: "Rs. 55,000" },
+    { name: "skardu/hunza", days: "6 Day", price: "Rs. 150,000" },
+    { name: "ganga choti kashmir", days: "1 Day", price: "Rs. 30,000" },
+    { name: "toli peer banjosa lake", days: "1 Day", price: "Rs. 25,000" },
+    { name: "kumrat valley", days: "3 Day", price: "Rs. 60,000" },
+    { name: "Murree", days: "1 Day", price: "Rs. 14,000" },
   ];
 
   return (
@@ -33,7 +38,7 @@ function App() {
       
             
   <div className="packages">
-        <h2>Our Tour Packages</h2>
+        <h2>Our Tour Packages for 7 seater vehicle(changan karvaan)</h2>
 
         {tours.map((tour, i) => (
           <div className="card" key={i}>
@@ -197,20 +202,20 @@ function App() {
 
   <div className="card">
     <h3>⭐⭐⭐⭐⭐</h3>
-    <p>"Excellent service and very comfortable journey!"</p>
-    <strong>- Ali Khan</strong>
+    <p>"Excellent service and very comfortable journey!Rizwan bhai ki driving bht awla ha."</p>
+    <strong>-Mohsin Ali Khan</strong>
   </div>
 
   <div className="card">
     <h3>⭐⭐⭐⭐⭐</h3>
-    <p>"Highly recommended for family tours."</p>
-    <strong>- Ahmed Raza</strong>
+    <p>"Highly recommended for family tours.Rizwan bhai is very nice guy"</p>
+    <strong>- tabassum khan</strong>
   </div>
 
   <div className="card">
     <h3>⭐⭐⭐⭐⭐</h3>
-    <p>"Professional drivers and affordable prices."</p>
-    <strong>- Usman</strong>
+    <p>"Rizwan bhai is very Professional driver and they have affordable prices."</p>
+    <strong>- kamil khan</strong>
   </div>
 </div>
 {/* Gallery */}
