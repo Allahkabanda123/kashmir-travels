@@ -9,9 +9,8 @@ function App() {
     { name: "Swat", days: "3 Days", price: "Rs. 55,000" },
     { name: "skardu/hunza", days: "6 Day", price: "Rs. 150,000" },
     { name: "ganga choti kashmir", days: "1 Day", price: "Rs. 30,000" },
-    { name: "toli peer banjosa lake", days: "1 Day", price: "Rs. 25,000" },
+    { name: "toli peer/banjosa lake", days: "1 Day", price: "Rs. 25,000" },
     { name: "kumrat valley", days: "3 Day", price: "Rs. 60,000" },
-    { name: "Murree", days: "1 Day", price: "Rs. 14,000" },
   ];
 
   return (
@@ -222,11 +221,9 @@ function App() {
 <div className="gallery">
   <h2>Gallery</h2>
 
-  <div className="card">📸 Murree Tour</div>
-  <div className="card">📸 Shogran Tour</div>
-  <div className="card">📸 Neelum Valley</div>
-  <div className="card">📸 Naran Kaghan</div>
-  <div className="card">📸 Swat Tour</div>
+  <div className="card">📸 Neelum Valley tours</div>
+  <div className="card">📸 Naran / Kaghan tours</div>
+  <div className="card">📸 Swat / kalam Tours</div>
 </div>
 </div>
 {/* Contact Us */}
@@ -236,6 +233,8 @@ function App() {
   <p>📞 Phone: +92 344 9333322</p>
 
   <p>📱 WhatsApp: +92 344 9333322</p>
+
+  <p>📱 WhatsApp: +92 308 9333399</p>
 
   <p>📧 Email: rizwan.shaheen66@gmail.com</p>
 
